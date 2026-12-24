@@ -62,7 +62,9 @@ iteration = 0
 max_iteration = 10
 
 agent_rules = [{
-    'role'
+    'role': "system",
+    "content" : """
+    """
 }]
 
 while iteration < max_iteration:
